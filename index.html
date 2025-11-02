@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>🌟 CodeAlpha Gallery Showcase</h1>
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <div class="gallery">
+    <div class="img-card nature">
+      <img src="./images/img1.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Coding</div>
+    </div>
+    <div class="img-card city">
+      <img src="./images/city1.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">City</div>
+    </div>
+    <div class="img-card nature">
+      <img src="images/img3.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Ocean Arch</div>
+    </div>
+    <div class="img-card city">
+      <img src="images/city2.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">City</div>
+    </div>
+    <div class="img-card nature">
+      <img src="images/img5.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Pineapple</div>
+    </div>
+    <div class="img-card city">
+      <img src="images/city3.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">City</div>
+    </div>
+     <div class="img-card nature">
+      <img src="images/img10.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Flower</div>
+    </div>
+    <div class="img-card city">
+      <img src="./images/karachi.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">Karachi City</div>
+    </div>
+       <div class="img-card nature">
+      <img src="images/img9.png" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Teady bear</div>
+    </div>
+      <div class="img-card city">
+      <img src="./images/islamabad.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">Islamabad City</div>
+    </div>
+       <div class="img-card nature">
+      <img src="images/img7.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">ColorFull Flower</div>
+    </div>
+      <div class="img-card city">
+      <img src="./images/lahore.png" alt="City" onclick="openLightbox(this)" />
+      <div class="caption">Lahore City</div>
+    </div>
+     <div class="img-card nature">
+      <img src="images/img8.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Coding</div>
+    </div>
+     <div class="img-card city">
+      <img src="images/hydrabad.png" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Hydrabad city</div>
+    </div>
+     <div class="img-card nature">
+      <img src="images/img6.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Good Fellings</div>
+    </div>
+       <div class="img-card city">
+      <img src="images/peshawar.png" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">peshawar city</div>
+    </div>
+     <div class="img-card nature">
+      <img src="images/img2.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Seaside</div>
+    </div>
+     <div class="img-card nature">
+      <img src="images/img4.jpg" alt="Nature" onclick="openLightbox(this)" />
+      <div class="caption">Leaves</div>
+    </div>
+</div>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img" src="" alt="Preview" />
+    <div class="nav">
+      <button onclick="prevImage()">⟨</button>
+      <button onclick="nextImage()">⟩</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
